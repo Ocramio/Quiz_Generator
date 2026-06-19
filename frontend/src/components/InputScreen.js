@@ -43,7 +43,6 @@ function InputScreen({ onStartQuiz }) {
           num_questions: num,
           topic: topic.trim(),
           difficulty: difficulty,
-          model: 'gemini-3.1-flash-lite',
           language: language
         }),
       });
